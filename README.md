@@ -29,7 +29,7 @@ The notebook includes:
 
 Preprocessing is learned from the training data only. This includes feature scaling, categorical encoding, duration-category cutoffs, and fixation-distance zones. This prevents information from the test set from influencing model training.
 
-Screen zones, blink variables, and fixation-distance zones are treated as categorical variables rather than continuous measurements.
+Blink variables and fixation-distance zones are treated as categorical variables rather than continuous measurements.
 
 ## Running the Notebook
 
